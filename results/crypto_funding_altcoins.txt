@@ -1,0 +1,136 @@
+Downloading candles + funding from Binance...
+Downloading open interest (first run is slow, then cached in ./data)...
+  2171 days cached, downloading 0 with 32 parallel connections...
+
+=== SOLUSDT 2021-01-01 -> 2026-12-11 | OI=True CVD=False z=1.5 ===
+  total_%                -11.93
+  CAGR_%                  -2.11
+  sharpe                   0.09
+  max_dd_%               -65.49
+  trades                 134.00
+  hit_rate_%              51.49
+  time_in_market_%         5.75
+  price P&L (sum)         7.76%
+  funding P&L (sum)      28.06%   <- if this is most of the profit, the 'signal' is just collecting funding
+  fees+slippage         -18.76%
+  LONG  trades: 134  win  51.5%  total   26.43%
+
+  Buy & hold: total 3487.9%  sharpe 1.09  max_dd -96.6%
+  Random-entry baseline: median -19.7%  | strategy beats 55% of random runs
+  (need to beat ~95% of random runs before taking it seriously)
+
+  Per year (does it work every year, or just one lucky one?):
+    2021:   -3.24%
+    2022:  -38.42%
+    2023:   12.04%
+    2024:   29.00%
+    2025:   23.32%
+    2026:  -17.07%
+
+  Chart saved: SOLUSDT_backtest.png
+Downloading candles + funding from Binance...
+Downloading open interest (first run is slow, then cached in ./data)...
+  0 days cached, downloading 2171 with 32 parallel connections...
+    100/2171  (3s)
+    200/2171  (5s)
+    300/2171  (6s)
+    400/2171  (8s)
+    500/2171  (10s)
+    600/2171  (11s)
+    700/2171  (12s)
+    800/2171  (14s)
+    900/2171  (16s)
+    1000/2171  (18s)
+    1100/2171  (19s)
+    1200/2171  (21s)
+    1300/2171  (23s)
+    1400/2171  (25s)
+    1500/2171  (26s)
+    1600/2171  (28s)
+    1700/2171  (30s)
+    1800/2171  (32s)
+    1900/2171  (33s)
+    2000/2171  (35s)
+    2100/2171  (37s)
+    2171/2171  (38s)
+
+=== BNBUSDT 2021-01-01 -> 2026-12-11 | OI=True CVD=False z=1.5 ===
+  total_%                -19.70
+  CAGR_%                  -3.62
+  sharpe                  -0.12
+  max_dd_%               -38.57
+  trades                 102.00
+  hit_rate_%              55.88
+  time_in_market_%         4.81
+  price P&L (sum)        -9.48%
+  funding P&L (sum)      10.96%   <- if this is most of the profit, the 'signal' is just collecting funding
+  fees+slippage         -14.28%
+  LONG  trades: 102  win  55.9%  total   -5.66%
+
+  Buy & hold: total 1064.0%  sharpe 0.93  max_dd -72.5%
+  Random-entry baseline: median -11.7%  | strategy beats 38% of random runs
+  (need to beat ~95% of random runs before taking it seriously)
+
+  Per year (does it work every year, or just one lucky one?):
+    2021:    2.18%
+    2022:    6.89%
+    2023:   -1.90%
+    2024:  -14.22%
+    2025:  -12.47%
+    2026:   -0.18%
+
+  Chart saved: BNBUSDT_backtest.png
+Downloading candles + funding from Binance...
+Downloading open interest (first run is slow, then cached in ./data)...
+  0 days cached, downloading 2171 with 32 parallel connections...
+    100/2171  (3s)
+    200/2171  (4s)
+    300/2171  (6s)
+    400/2171  (8s)
+    500/2171  (9s)
+    600/2171  (11s)
+    700/2171  (13s)
+    800/2171  (14s)
+    900/2171  (16s)
+    1000/2171  (18s)
+    1100/2171  (19s)
+    1200/2171  (21s)
+    1300/2171  (23s)
+    1400/2171  (25s)
+    1500/2171  (27s)
+    1600/2171  (29s)
+    1700/2171  (30s)
+    1800/2171  (32s)
+    1900/2171  (34s)
+    2000/2171  (36s)
+    2100/2171  (37s)
+    2171/2171  (39s)
+
+=== XRPUSDT 2021-01-01 -> 2026-12-11 | OI=True CVD=False z=1.5 ===
+  total_%                -44.84
+  CAGR_%                  -9.52
+  sharpe                  -0.26
+  max_dd_%               -51.63
+  trades                 182.00
+  hit_rate_%              51.10
+  time_in_market_%         6.91
+  price P&L (sum)       -16.45%
+  funding P&L (sum)       1.87%   <- if this is most of the profit, the 'signal' is just collecting funding
+  fees+slippage         -25.48%
+  LONG  trades: 182  win  51.1%  total  -27.32%
+
+  Buy & hold: total 239.4%  sharpe 0.68  max_dd -84.5%
+  Random-entry baseline: median -22.6%  | strategy beats 22% of random runs
+  (need to beat ~95% of random runs before taking it seriously)
+
+  Per year (does it work every year, or just one lucky one?):
+    2021:   -8.22%
+    2022:  -13.74%
+    2023:   -8.23%
+    2024:   23.73%
+    2025:  -15.96%
+    2026:  -26.99%
+
+  Chart saved: XRPUSDT_backtest.png
+
+(All results above are also saved in results.txt)

@@ -1,0 +1,20 @@
+VWAP-HLC3 LAB  (1-hour crypto)   periods: OLD=2020-mid 2023  NEW=mid 2023-now
+
+SHARPE per market (old / new). Higher = better return per risk. Compare with B&H column.
+  market         DAYVWAP       DAYREV         T24h          T7d          B&H
+  BNBUSDT     0.82/-2.05  -0.51/ 0.41   1.31/-1.12   1.09/ 0.14   1.17/ 0.60
+  BTCUSDT    -0.52/-2.18  -0.51/-0.44  -0.09/-1.09   0.97/-0.03   0.93/ 0.50
+  ETHUSDT     0.82/-1.16   0.08/-0.10   1.15/-0.59   1.46/-0.32   1.31/ 0.18
+  SOLUSDT     1.06/-0.89   0.75/ 0.45   1.29/ 0.06   1.38/ 0.36   1.15/ 0.80
+  XRPUSDT    -0.28/-1.35  -0.35/ 0.02  -0.02/ 0.04   0.42/ 0.34   0.79/ 0.58
+
+SUMMARY per strategy (averages over all markets)
+  strategy  per yr% old    new  sharpe old    new  max dd%  buys/yr  in mkt%   beats B&H sharpe in BOTH
+  DAYVWAP          15.9  -53.3        0.38  -1.53    -90.6    887.5       51                0/5 markets
+  DAYREV           -9.6   -0.7       -0.11   0.07    -55.4    121.1       10                0/5 markets
+  T24h             47.6  -25.3        0.73  -0.54    -73.8    497.6       52                0/5 markets
+  T7d              71.4   -4.0        1.06   0.10    -67.4    168.2       51                0/5 markets
+  B&H              75.1   15.5        1.07   0.53    -78.6      0.3      100                          -
+
+HOW TO READ: a strategy is promising only if 'beats B&H sharpe in BOTH' is high (like 60%+ of markets).
+If it is around 25% or lower, it is no better than chance. Lower max dd% with similar Sharpe is also a plus.

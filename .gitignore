@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+cot_data/
+data/
+*_log.csv
+signal_log.csv
